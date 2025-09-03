@@ -1,0 +1,10 @@
+[Unit]
+Description=Solar pi service
+
+[Service]
+WorkingDirectory=/srv/solarpi
+ExecStart=/usr/bin/python service.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

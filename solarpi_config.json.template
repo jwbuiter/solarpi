@@ -1,0 +1,7 @@
+{
+  "api": "https://www.zonmonitor.nl/wp-json/mercurius/v1/curtailment/project/",
+  "project": "1235",
+  "key": "ZonTestCurtailment",
+  "gpio": 17,
+  "interval": 5
+}
